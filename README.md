@@ -1,4 +1,7 @@
-# Parallel Prospect Brief
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/readme/header-dark.png">
+  <img src="brand/readme/header-light.png" alt="Parallel Prospect Brief: Walking into a first sales call with every claim sourced.">
+</picture>
 
 Type a company name, get a cited one-page sales brief: what they build, how strongly they're investing in AI agents, which Parallel API fits, a first-call pitch, why now, who to talk to, discovery questions, and likely objections.
 
@@ -42,3 +45,7 @@ npm run sample   # regenerates examples/sample-brief.md from the invented fixtur
 ```
 
 The tests run offline against an invented fixture, so they cost nothing and need no key.
+
+---
+
+<p align="center"><a href="https://chaekim.vercel.app"><img src="brand/readme/seal.svg" width="10" height="10" alt=""> <sub>a Chae Kim build</sub></a></p>
