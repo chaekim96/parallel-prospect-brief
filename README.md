@@ -29,6 +29,12 @@ Briefs are saved to `briefs/<company>.md`, with the raw JSON (output, citations,
 
 If something goes wrong, the CLI says what in plain language: a rejected key, an account out of credits, or a request Parallel didn't accept (rerun with `--dry-run` to see it).
 
+## Screenshots
+
+Sample data: every fact in this brief is invented to show the format. It is not a real Task API run.
+
+![The illustrative brief for an invented company, Example Co, rendered as markdown: a table of what they do, products, agent signal, where web data fits, current web stack and best-fit API, then the first-call pitch, why now, who to talk to, discovery questions, likely objections and a numbered source list.](docs/screenshots/sample-brief.jpg)
+
 ## How it works
 
 - `src/schema.ts`: the brief as a Task API JSON output schema (13 fields, enums for agent signal and best-fit API)
@@ -45,6 +51,13 @@ npm run sample   # regenerates examples/sample-brief.md from the invented fixtur
 ```
 
 The tests run offline against an invented fixture, so they cost nothing and need no key.
+
+## Status
+
+- Not yet run against the live Parallel API. That needs a Parallel account and key. Everything so far was built and tested offline, so the first live run is the real test of the schema.
+- The 6 offline tests pass (`npm test`).
+- The sample brief is invented to show the format.
+- Parallel's prices and customers in `src/seller-context.ts` were checked on 2026-10-22. Re-check them before a demo.
 
 ---
 
